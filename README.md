@@ -12,8 +12,9 @@ Traducción no oficial, hecha por fans, del visual novel **Summer Clover** de St
 - ✅ Ruta común (`A_Story`, 12 guiones)
 - ✅ Ruta de Kasumi completa: 10/10 capítulos principales, 5 guiones secundarios y las 10 escenas de galería (KasumiHCG01-10)
 - ✅ Ruta de Ayano completa: 8 guiones de `F_Story2`, 10/10 capítulos principales (`Ayano_01-10`), 5 guiones secundarios y las 10 escenas de galería (AyanoHCG01-10)
-- ⏳ Rutas de Shizuku y Sizuko: pendientes
-- ⏳ Guiones varios (cocina, cuarto, minijuegos, etc.): pendientes
+- ✅ Ruta de Shizuku completa: 11 guiones de `F_Story3`, 10/10 capítulos principales (`Shizuku_01-10`), 5 guiones secundarios y las 12 escenas de galería (ShizukuHCG01-10 + variantes)
+- ✅ Ruta de Sizuko completa: 13/13 capítulos principales (`SizukoStory_01-13`), 3 guiones secundarios y las 8 escenas de galería (SizukoHCG01-08)
+- ⏳ Guiones varios (cocina, cuarto, minijuegos, finales, etc.): pendientes — es lo único que falta para el 100% del juego
 
 Este es un trabajo en progreso. Las traducciones se van agregando guion por guion, verificadas en el juego antes de subirlas.
 
